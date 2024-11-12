@@ -124,4 +124,15 @@ Unit tests focus on testing individual components in isolation, particularly the
 * Responsibilities:
    * Test each CRUD operation in ProductService.
    * Mock database interactions to isolate logic.
+
+
+### 8.2 Integration Tests
+Integration tests validate the full stack of the application, testing API endpoints to ensure they behave correctly when interacting with the database and other services. These tests verify that data flows correctly through the layers (routing, controller, service, database).
+
+* Testing Tool: Supertest
+* Testing Files: Located in src/tests/productApi.test.ts
+* Responsibilities:
+   * Test API endpoints for CRUD operations.
+   * Verify correct HTTP status codes and response structures.
+   * Ensure that endpoints handle errors as expected.
    

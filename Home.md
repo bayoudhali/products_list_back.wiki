@@ -136,3 +136,11 @@ Integration tests validate the full stack of the application, testing API endpoi
    * Verify correct HTTP status codes and response structures.
    * Ensure that endpoints handle errors as expected.
    
+### 8.3 Running the Tests
+To run the tests, execute the following command:
+
+`npm test`
+
+
+### 9. Summary
+This project is designed with modularity and maintainability in mind, using TypeScript and a well-organized structure with controllers, services, routes, and validation layers. The Swagger documentation and comprehensive testing strategy ensure that the API is robust, maintainable, and easy to understand for future development or onboarding.

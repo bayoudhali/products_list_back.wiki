@@ -118,8 +118,10 @@ To access the Swagger documentation:
 
 ### 8.1 Unit Tests
 Unit tests focus on testing individual components in isolation, particularly the service layer where the business logic is implemented. These tests ensure that each function behaves as expected without requiring a running server or database connection.
-    * Test Framework: Jest
-    * Testing Files: Located in src/tests/productService.test.ts
-    * Responsibilities:
-      * Test each CRUD operation in ProductService.
-      * Mock database interactions to isolate logic.
+
+* Test Framework: Jest
+* Testing Files: Located in src/tests/productService.test.ts
+* Responsibilities:
+   * Test each CRUD operation in ProductService.
+   * Mock database interactions to isolate logic.
+   

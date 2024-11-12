@@ -113,3 +113,13 @@ The API is documented with Swagger, accessible at /api-docs. The documentation p
 To access the Swagger documentation:
     * Start the server.
     * Open your browser and navigate to http://localhost:5000/api-docs.
+
+### 8 Swagger Documentation
+
+### 8.1 Unit Tests
+Unit tests focus on testing individual components in isolation, particularly the service layer where the business logic is implemented. These tests ensure that each function behaves as expected without requiring a running server or database connection.
+    * Test Framework: Jest
+    * Testing Files: Located in src/tests/productService.test.ts
+    * Responsibilities:
+      * Test each CRUD operation in ProductService.
+      * Mock database interactions to isolate logic.
